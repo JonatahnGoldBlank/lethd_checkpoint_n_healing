@@ -1,0 +1,1 @@
+npc1test = true;

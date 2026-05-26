@@ -1,0 +1,1 @@
+if (popped == true) { image_speed = 1 };

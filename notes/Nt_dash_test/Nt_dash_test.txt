@@ -1,0 +1,44 @@
+//just want to say that if you read it bc ur bored gnaemaker deleted my whole code and that's sucks ass and i explained it soo good
+
+_dashKey = keyboard_check(ord("X"));
+_dashKeyPressed = keyboard_check_pressed(ord("X"));
+
+if dashing {
+		//----basically if we're dashing, cancel all the rest of the acts bc i don't have powers to make a state machine :)
+
+	jumpHoldTimer = 0;
+		
+		grav = 0;
+		yspd =0;
+		//we can't crouch since we're pn a ladder
+		crouching = false;
+		//set the number of jumps performed to 0 so mainch will be able to jump between ladders
+		jumpCount = 0;
+}
+
+//-----------firstly let's count a single press on the button to perform the shortest dash-----------//
+if _dashKey && !dashKeyPressed {	
+	if !dashing {
+	dashing = true;
+		dash_accumilation = 0; //set to 0 before every dash
+		if dash_accumilation =< dash_min_length {
+			x += (dash_speed * (sign(face))); the last expression will return either 1 or -1 so it'll multiply the speed w that
+			dash_accumilation += abs(dash_speed * (sign(face))); //absolute value so i won't have to deal will negative measurements
+			
+			//because we add the same value to these variables, the dash_accumilation will (i think) start measuring the length of the dash from the moment u start performing the dash
+		}
+	} 
+	//set all the variables back once the dash is over (i think that's the right place to write this piece of code) 
+	if (dash_accumilation > dash_min_length) && !dashKryPressed {	 //maybe i still need to check if i still don't make a long press
+		dashing = false;
+		dash_accumilation = 0;
+	}
+}
+
+//---------now, as long we're still pressing the dash button, keep the dash, but if we're off limit, stop the dash------------//
+
+if _dashKey && dash_keyPressed {	//basically repeat everything now
+	if !dashing {
+	
+	}
+}

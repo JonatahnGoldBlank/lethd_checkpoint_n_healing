@@ -1,0 +1,1 @@
+puzzle1_switch = true;

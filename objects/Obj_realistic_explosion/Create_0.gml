@@ -1,0 +1,1 @@
+audio_play_sound(Snd_realistic_explosion, 100, false);

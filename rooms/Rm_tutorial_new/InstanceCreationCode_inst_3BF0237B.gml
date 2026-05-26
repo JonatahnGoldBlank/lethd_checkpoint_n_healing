@@ -1,0 +1,1 @@
+name = "switch 1";

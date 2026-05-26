@@ -1,0 +1,1 @@
+Scr_bg_music(Snd_garbage_noise);

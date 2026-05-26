@@ -1,0 +1,1 @@
+global.collision_number_spamton = 0;

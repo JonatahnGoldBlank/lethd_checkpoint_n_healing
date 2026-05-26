@@ -1,0 +1,1 @@
+my_switch_name = "button 1";

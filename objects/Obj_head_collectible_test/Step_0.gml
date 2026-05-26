@@ -1,0 +1,1 @@
+Scr_head_collectible(2);

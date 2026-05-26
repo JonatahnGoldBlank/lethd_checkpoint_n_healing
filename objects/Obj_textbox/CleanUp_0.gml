@@ -1,0 +1,1 @@
+//if font_exists(Font_main) font_delete(Font_main);

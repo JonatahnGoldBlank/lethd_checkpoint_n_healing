@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"",
+  "%Name":"Nt_dash_test",
+  "name":"Nt_dash_test",
+  "parent":{
+    "name":"Notes",
+    "path":"folders/Notes.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}

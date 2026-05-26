@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"Shd_transparent_layer",
+  "name":"Shd_transparent_layer",
+  "parent":{
+    "name":"Shaders",
+    "path":"folders/Shaders.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}

@@ -1,0 +1,1 @@
+sprite_index = Spr_destroyable_shelf_1;

@@ -1,0 +1,1 @@
+player_from_right = true;
